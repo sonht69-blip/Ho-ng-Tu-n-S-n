@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-greenwich-navy: #041B44;
+  --color-greenwich-deep: #062863;
+  --color-greenwich-royal: #0052B4;
+  --color-greenwich-cobalt: #0A66C2;
+  --color-greenwich-cyan: #22C3F0;
+  --color-greenwich-ice: #EBF5FC;
+  --color-greenwich-orange: #F26522;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 76px;
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
+    font-feature-settings: "cv02" 1, "cv03" 1, "cv04" 1, "cv11" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body, button, input, textarea, select {
+    font-family: var(--font-sans);
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-optical-sizing: none;
+    font-variation-settings: "opsz" 18;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "cv02" 1, "cv03" 1, "cv04" 1, "cv11" 1;
+}
+
+/* Subtle architectural crystal facet backdrop inspired by the official event KV */
+.kv-hero-surface {
+  background-color: #041B44;
+  background-image:
+    radial-gradient(ellipse 70% 60% at 15% 15%, rgba(0, 122, 229, 0.42), transparent 65%),
+    radial-gradient(ellipse 55% 55% at 85% 80%, rgba(34, 195, 240, 0.22), transparent 62%),
+    linear-gradient(135deg, #031538 0%, #072B6B 52%, #052052 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

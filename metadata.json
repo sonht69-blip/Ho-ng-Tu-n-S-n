@@ -1,0 +1,6 @@
+{
+  "name": "CEO for a Day — Greenwich Việt Nam",
+  "description": "Trang giới thiệu và đăng ký tham dự sự kiện hướng nghiệp CEO for a Day: Từ ghế giảng đường đến bàn điều hành tại Greenwich Việt Nam - Cơ sở Hà Nội ngày 05/12/2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
